@@ -2,7 +2,7 @@ from pathlib import Path
 import requests
 
 BASE_URL = "https://pub-e682421888d945d684bcae8890b0ec20.r2.dev/data"
-TABLES = ["players", "player_valuations", "appearances", "clubs", "competitions"]
+TABLES = ["players", "player_valuations", "appearances", "clubs", "competitions",  "games", "club_games"]
 RAW_DIR = Path("data/raw")
 
 
